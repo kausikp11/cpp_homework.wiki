@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: fortune_teller_ex2
-Commit: cc860daa935789e31d1f823cc132f9efe2cc9416
+Commit: 999fff29e00e663222b73ebc97caf76c1dfc8e6e
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -36,10 +36,9 @@ echo You spring fearless clever | ./fortune_teller
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
--You, the brilliant STL guru that is not afraid of C++ error messages
 +
 +Here is your description:
-+You, the clever STL guru that eats UB for breakfast
+ You, the clever STL guru that eats UB for breakfast
 
 ```
 
@@ -51,7 +50,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-You, the brilliant STL guru that is not afraid of C++ error messages
+You, the clever STL guru that eats UB for breakfast
 
 ```
 
