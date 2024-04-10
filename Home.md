@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: Fortune_teller_second_commit
-Commit: 12d687d93f4e5230122ba2d101c3663c9e735b4b
+Commit: b092d0c54ec24a0d9e3ad4f0dc20c713b98dbb8e
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -11,19 +11,18 @@ Commit: 12d687d93f4e5230122ba2d101c3663c9e735b4b
 | Homework 1 | Print hello world | Build binary | ✅ |
 |  |  | Output is correct | ✅ |
 | Homework 2 | Fortune teller | Build binary | ✅ |
-|  |  | Fortune telling checks out for you in spring | ✅ |
-|  |  | Fortune telling checks out for me in autumn | ❌ |
+|  |  | Fortune telling checks out for you in spring | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for me in autumn</b></summary>
+<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
 
 
 **`Status code`** 13
 
 **`Input`**
 ```
-echo I autumn fearless clever | ./fortune_teller
+echo You spring fearless clever | ./fortune_teller
 ```
 
 **`Output mismatch`**
@@ -37,8 +36,8 @@ echo I autumn fearless clever | ./fortune_teller
  Please enter another adjective:
  
  Here is your description:
--I, the clever coding beast that eats UB for breakfast
-+I, the clever coding beast that finds errors quicker than the compiler
+-You, the clever STL guru that finds errors quicker than the compiler
++You, the clever STL guru that eats UB for breakfast
 
 ```
 
@@ -52,7 +51,7 @@ Please enter an adjective:
 Please enter another adjective:
 
 Here is your description:
-I, the clever coding beast that eats UB for breakfast
+You, the clever STL guru that finds errors quicker than the compiler
 
 ```
 
