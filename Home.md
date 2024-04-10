@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: Fortune_teller_second_commit
-Commit: 2ec6b6ded2c4742829d53a16ff8e7f9c234426c3
+Commit: 12d687d93f4e5230122ba2d101c3663c9e735b4b
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
