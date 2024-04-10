@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
-Branch: revert-4-Fortune_teller_second_commit
-Commit: b318afccd36b7e99cf1956641aa961f8b58da9e9
+Branch: Fortune_teller_second_commit
+Commit: 2ec6b6ded2c4742829d53a16ff8e7f9c234426c3
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -11,18 +11,19 @@ Commit: b318afccd36b7e99cf1956641aa961f8b58da9e9
 | Homework 1 | Print hello world | Build binary | ✅ |
 |  |  | Output is correct | ✅ |
 | Homework 2 | Fortune teller | Build binary | ✅ |
-|  |  | Fortune telling checks out for you in spring | ❌ |
+|  |  | Fortune telling checks out for you in spring | ✅ |
+|  |  | Fortune telling checks out for me in autumn | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
+<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for me in autumn</b></summary>
 
 
 **`Status code`** 13
 
 **`Input`**
 ```
-echo You spring fearless clever | ./fortune_teller
+echo I autumn fearless clever | ./fortune_teller
 ```
 
 **`Output mismatch`**
@@ -31,14 +32,13 @@ echo You spring fearless clever | ./fortune_teller
 
 +++ Expected output
 
-@@ -4,4 +4,6 @@
+@@ -6,4 +6,4 @@
 
- (pick from 'spring', 'summer', 'autumn', 'winter')
- Please enter an adjective:
  Please enter another adjective:
-+
-+Here is your description:
- You, the clever STL guru that eats UB for breakfast
+ 
+ Here is your description:
+-I, the clever coding beast that eats UB for breakfast
++I, the clever coding beast that finds errors quicker than the compiler
 
 ```
 
@@ -50,7 +50,9 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-You, the clever STL guru that eats UB for breakfast
+
+Here is your description:
+I, the clever coding beast that eats UB for breakfast
 
 ```
 
