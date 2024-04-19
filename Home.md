@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: homework_4_header_cmake
-Commit: 8f623d98bd01654342e2e5e8b15ffa66fa521e49
+Commit: 83be42f5614bea294cdd4e59321c3f9766754fff
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -46,13 +46,19 @@ gmake: *** [Makefile:146: all] Error 2
 [  5%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
 [ 10%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
 [ 15%] Linking CXX static library libstring_split.a
-[ 15%] Built target string_split
-[ 20%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
-[ 25%] Linking CXX static library libstring_trim.a
-[ 25%] Built target string_trim
-[ 30%] Building CXX object examples/CMakeFiles/split_strings.dir/split_strings.cpp.o
-[ 35%] Linking CXX static library ../../../lib/libgtest.a
-[ 35%] Built target gtest
+[ 20%] Linking CXX static library ../../../lib/libgtest.a
+[ 20%] Built target string_split
+[ 25%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
+[ 25%] Built target gtest
+[ 30%] Building CXX object external/googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+[ 35%] Linking CXX static library libstring_trim.a
+[ 35%] Built target string_trim
+[ 40%] Building CXX object external/googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 45%] Linking CXX static library ../../../lib/libgtest_main.a
+[ 45%] Built target gtest_main
+[ 50%] Building CXX object examples/CMakeFiles/split_strings.dir/split_strings.cpp.o
+[ 55%] Linking CXX static library ../../../lib/libgmock.a
+[ 55%] Built target gmock
 
 ```
 
