@@ -43,8 +43,8 @@ gmake: *** [Makefile:146: all] Error 2
 
 **`stdout`**
 ```
-[  5%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
-[ 10%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  5%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[ 10%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
 [ 15%] Linking CXX static library ../../../lib/libgtest.a
 [ 15%] Built target gtest
 
@@ -76,8 +76,8 @@ gmake: *** [Makefile:146: all] Error 2
 
 **`stdout`**
 ```
+[  5%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
 [ 10%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
-[ 10%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
 [ 15%] Linking CXX static library ../../../lib/libgtest.a
 [ 15%] Built target gtest
 
