@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
-Branch: main
-Commit: de64fca2ce1267fa233bfebfb30e701ce1e206ee
+Branch: homework_4_cmake_library
+Commit: 8d1a7924e6e8b64ead3abc7865415583d82accf5
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -17,58 +17,100 @@ Commit: de64fca2ce1267fa233bfebfb30e701ce1e206ee
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
 | Homework 4 | Strings processing library | Configure CMake | ✅ |
-|  |  | Build code | ❌ |
+|  |  | Build code | ✅ |
+|  |  | Run your tests | ❌ |
 |  | Strings processing binaries | Configure CMake | ✅ |
-|  |  | Build code | ❌ |
+|  |  | Build code | ✅ |
+|  |  | Split string | ✅ |
+|  |  | Trim string | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 4 | Strings processing library | Build code</b></summary>
+<details><summary><b>Homework 4 | Strings processing library | Run your tests</b></summary>
 
 
-**`Status code`** 2
+**`Status code`** 8
 
 **`stderr`**
 ```css
-/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/examples/trim_strings.cpp: In function ‘int main()’:
-/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/examples/trim_strings.cpp:12:26: error: ‘str’ was not declared in this scope; did you mean ‘std’?
-   12 |   std::getline(std::cin, str);
-      |                          ^~~
-      |                          std
-/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/examples/trim_strings.cpp:13:3: error: ‘output’ was not declared in this scope
-   13 |   output = no_strings_attached::Trim(str);
-      |   ^~~~~~
-/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/examples/trim_strings.cpp:14:3: error: ‘ouput_string’ was not declared in this scope
-   14 |   ouput_string = "Your trimmed string: '"s + output+"'"s;
-      |   ^~~~~~~~~~~~
-gmake[2]: *** [examples/CMakeFiles/trim_strings.dir/build.make:76: examples/CMakeFiles/trim_strings.dir/trim_strings.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:1080: examples/CMakeFiles/trim_strings.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
-gmake: *** [Makefile:146: all] Error 2
+Errors while running CTest
 
 ```
 
 **`stdout`**
 ```
-[  5%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
-[ 10%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
-[ 15%] Linking CXX static library libstring_split.a
-[ 20%] Linking CXX static library ../../../lib/libgtest.a
-[ 20%] Built target string_split
-[ 25%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
-[ 25%] Built target gtest
-[ 30%] Building CXX object external/googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
-[ 35%] Linking CXX static library libstring_trim.a
-[ 35%] Built target string_trim
-[ 40%] Building CXX object external/googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
-[ 45%] Linking CXX static library ../../../lib/libgtest_main.a
-[ 45%] Built target gtest_main
-[ 50%] Building CXX object examples/CMakeFiles/split_strings.dir/split_strings.cpp.o
-[ 55%] Linking CXX executable split_strings
-[ 55%] Built target split_strings
-[ 60%] Building CXX object examples/CMakeFiles/trim_strings.dir/trim_strings.cpp.o
-[ 65%] Linking CXX static library ../../../lib/libgmock.a
-[ 65%] Built target gmock
+Internal ctest changing into directory: /tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/build
+Test project /tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/build
+    Start 1: TestTopic.HelloWorldSplit
+    Start 2: TestTopic.RandomString
+1/6 Test #1: TestTopic.HelloWorldSplit ........   Passed    0.00 sec
+    Start 3: TestTopic.hellokLeft
+2/6 Test #2: TestTopic.RandomString ...........***Failed    0.00 sec
+Running main() from /tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/external/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TestTopic.RandomString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TestTopic
+[ RUN      ] TestTopic.RandomString
+/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/no_strings_attached/string_split_test.cpp:14: Failure
+Expected equality of these values:
+  no_strings_attached::Split("aaabaaba", "aa")
+    Which is: { "", "", "ab", "aba" }
+  assert_value
+    Which is: { "", "ab", "ba" }
+No a problem
+
+[  FAILED  ] TestTopic.RandomString (0 ms)
+[----------] 1 test from TestTopic (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestTopic.RandomString
+
+ 1 FAILED TEST
+
+    Start 4: TestTopic.hellokRight
+3/6 Test #3: TestTopic.hellokLeft .............   Passed    0.00 sec
+    Start 5: TestTopic.hellokBoth
+4/6 Test #4: TestTopic.hellokRight ............   Passed    0.00 sec
+    Start 6: TestTopic.hellokLeftwithh
+5/6 Test #5: TestTopic.hellokBoth .............***Failed    0.00 sec
+Running main() from /tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/external/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TestTopic.hellokBoth
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TestTopic
+[ RUN      ] TestTopic.hellokBoth
+/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/no_strings_attached/string_trim_test.cpp:18: Failure
+Expected equality of these values:
+  no_strings_attached::Trim(" hello ", ' ', no_strings_attached::Side::kBoth)
+    Which is: "hello"
+  assert_value
+    Which is: " hello"
+No a problem
+
+[  FAILED  ] TestTopic.hellokBoth (0 ms)
+[----------] 1 test from TestTopic (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestTopic.hellokBoth
+
+ 1 FAILED TEST
+
+6/6 Test #6: TestTopic.hellokLeftwithh ........   Passed    0.00 sec
+
+67% tests passed, 2 tests failed out of 6
+
+Total Test time (real) =   0.03 sec
+
+The following tests FAILED:
+	  2 - TestTopic.RandomString (Failed)
+	  5 - TestTopic.hellokBoth (Failed)
 
 ```
 
@@ -78,47 +120,36 @@ gmake: *** [Makefile:146: all] Error 2
 </details>
 
 
-<details><summary><b>Homework 4 | Strings processing binaries | Build code</b></summary>
+<details><summary><b>Homework 4 | Strings processing binaries | Trim string</b></summary>
 
 
-**`Status code`** 2
+**`Status code`** 13
 
-**`stderr`**
-```css
-/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/examples/trim_strings.cpp: In function ‘int main()’:
-/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/examples/trim_strings.cpp:12:26: error: ‘str’ was not declared in this scope; did you mean ‘std’?
-   12 |   std::getline(std::cin, str);
-      |                          ^~~
-      |                          std
-/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/examples/trim_strings.cpp:13:3: error: ‘output’ was not declared in this scope
-   13 |   output = no_strings_attached::Trim(str);
-      |   ^~~~~~
-/tmp/homework_checker/no_strings_attached_b432770cd33fd77b640f742838d2e280/examples/trim_strings.cpp:14:3: error: ‘ouput_string’ was not declared in this scope
-   14 |   ouput_string = "Your trimmed string: '"s + output+"'"s;
-      |   ^~~~~~~~~~~~
-gmake[2]: *** [examples/CMakeFiles/trim_strings.dir/build.make:76: examples/CMakeFiles/trim_strings.dir/trim_strings.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:1080: examples/CMakeFiles/trim_strings.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
-gmake: *** [Makefile:146: all] Error 2
+**`Input`**
+```
+echo "  hello world   " | ./build/examples/trim_strings
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1,3 +1,3 @@
+
+ Example program that trims strings.
+ Please enter a string:
+-Your trimmed string: ' hello world'
++Your trimmed string: 'hello world'
 
 ```
 
 **`stdout`**
 ```
-[  5%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
-[ 10%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
-[ 15%] Linking CXX static library libstring_split.a
-[ 15%] Built target string_split
-[ 20%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
-[ 25%] Linking CXX static library libstring_trim.a
-[ 25%] Built target string_trim
-[ 30%] Building CXX object examples/CMakeFiles/split_strings.dir/split_strings.cpp.o
-[ 35%] Linking CXX executable split_strings
-[ 35%] Built target split_strings
-[ 40%] Building CXX object examples/CMakeFiles/trim_strings.dir/trim_strings.cpp.o
-[ 45%] Linking CXX static library ../../../lib/libgtest.a
-[ 45%] Built target gtest
-
+Example program that trims strings.
+Please enter a string:
+Your trimmed string: ' hello world'
 ```
 
 
