@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: homework_5_pixelator
-Commit: 5ee91f988f7725dfce15a3cbe501289cc4ae4718
+Commit: 8a5428ef90d56e89ab0a3c817b68f8bdb07bebe1
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -44,7 +44,7 @@ Commit: 5ee91f988f7725dfce15a3cbe501289cc4ae4718
       |          ^~~~~~~~~~~~~~~~~~~~~~
 compilation terminated.
 gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:1229: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:1259: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
 gmake[1]: *** Waiting for unfinished jobs....
 gmake: *** [Makefile:166: all] Error 2
 
@@ -70,11 +70,12 @@ gmake: *** [Makefile:166: all] Error 2
 [  2%] Built target gtest
 [ 11%] Built target screen
 [ 13%] Built target gmock
-[ 16%] Built target gtest_main
-[ 18%] Built target stb_image_data_view
+[ 15%] Built target gtest_main
+[ 17%] Built target stb_image_data_view
 [ 20%] Built target gmock_main
-[ 21%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
-[ 67%] Built target dom
+[ 22%] Built target image
+[ 23%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
+[ 68%] Built target dom
 
 ```
 
