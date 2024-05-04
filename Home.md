@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: Homework_5_update
-Commit: 409d2b3f0d8f3fbd1c4ba526b021d3360e9dbdd7
+Commit: 3fc3be2218f522d4b7081f2a8e394b9f47fe7a53
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -26,119 +26,128 @@ Commit: 409d2b3f0d8f3fbd1c4ba526b021d3360e9dbdd7
 |  |  | Split string | ✅ |
 |  |  | Trim string | ✅ |
 | Homework 5 | Pixelator build | Configure CMake | ✅ |
-|  |  | Build code | ❌ |
+|  |  | Build code | ✅ |
+|  |  | Run your tests | ✅ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 5 | Pixelator build | Build code</b></summary>
+<details><summary><b>Homework 5 | Pixelator build | Run your and validation tests</b></summary>
 
 
-**`Status code`** 2
+**`Status code`** 8
 
 **`stderr`**
 ```css
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:6:1: error: definition of explicitly-defaulted ‘pixelator::StbImageDataView::StbImageDataView()’
-    6 | pixelator::StbImageDataView::StbImageDataView() : cols_{0}, rows_{0}, channels_{0}, image_data{nullptr} {};
-      | ^~~~~~~~~
-In file included from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:1:
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.hpp:16:3: note: ‘pixelator::StbImageDataView::StbImageDataView()’ explicitly defaulted here
-   16 |   StbImageDataView() = default;
-      |   ^~~~~~~~~~~~~~~~
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:6:59: error: mixing declarations and function-definitions is forbidden
-    6 | pixelator::StbImageDataView::StbImageDataView() : cols_{0}, rows_{0}, channels_{0}, image_data{nullptr} {};
-      |                                                           ^
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:6:66: error: expected constructor, destructor, or type conversion before ‘{’ token
-    6 | pixelator::StbImageDataView::StbImageDataView() : cols_{0}, rows_{0}, channels_{0}, image_data{nullptr} {};
-      |                                                                  ^
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:6:69: error: expected unqualified-id before ‘,’ token
-    6 | pixelator::StbImageDataView::StbImageDataView() : cols_{0}, rows_{0}, channels_{0}, image_data{nullptr} {};
-      |                                                                     ^
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:6:80: error: expected constructor, destructor, or type conversion before ‘{’ token
-    6 | pixelator::StbImageDataView::StbImageDataView() : cols_{0}, rows_{0}, channels_{0}, image_data{nullptr} {};
-      |                                                                                ^
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:6:83: error: expected unqualified-id before ‘,’ token
-    6 | pixelator::StbImageDataView::StbImageDataView() : cols_{0}, rows_{0}, channels_{0}, image_data{nullptr} {};
-      |                                                                                   ^
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:6:95: error: expected constructor, destructor, or type conversion before ‘{’ token
-    6 | pixelator::StbImageDataView::StbImageDataView() : cols_{0}, rows_{0}, channels_{0}, image_data{nullptr} {};
-      |                                                                                               ^
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:6:105: error: expected unqualified-id before ‘{’ token
-    6 | pixelator::StbImageDataView::StbImageDataView() : cols_{0}, rows_{0}, channels_{0}, image_data{nullptr} {};
-      |                                                                                                         ^
-In file included from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:1:
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.hpp: In constructor ‘pixelator::StbImageDataView::StbImageDataView(pixelator::StbImageDataView&&)’:
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.hpp:33:7: warning: ‘pixelator::StbImageDataView::channels_’ will be initialized after [-Wreorder]
-   33 |   int channels_;
-      |       ^~~~~~~~~
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.hpp:29:18: warning:   ‘unsigned char* pixelator::StbImageDataView::image_’ [-Wreorder]
-   29 |   unsigned char* image_{nullptr};
-      |                  ^~~~~~
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:23:1: warning:   when initialized here [-Wreorder]
-   23 | pixelator::StbImageDataView::StbImageDataView(StbImageDataView&& other_image):rows_{other_image.rows_}, cols_{other_image.cols_}, channels_{other_image.channels_},
-      | ^~~~~~~~~
-gmake[2]: *** [pixelator/CMakeFiles/stb_image_data_view.dir/build.make:76: pixelator/CMakeFiles/stb_image_data_view.dir/stb_image_data_view.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:1196: pixelator/CMakeFiles/stb_image_data_view.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
-gmake: *** [Makefile:166: all] Error 2
+Errors while running CTest
 
 ```
 
 **`stdout`**
 ```
-[  1%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
-[  2%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/box.cpp.o
-[  3%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/color.cpp.o
-[  4%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/color_info.cpp.o
-[  5%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/image.cpp.o
-[  6%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/screen.cpp.o
-[  7%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/string.cpp.o
-[  8%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/terminal.cpp.o
-[  9%] Linking CXX static library libftxui-screen.a
-[  9%] Built target screen
-[ 10%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/automerge.cpp.o
-[ 11%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/blink.cpp.o
-[ 12%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/bold.cpp.o
-[ 13%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/hyperlink.cpp.o
-[ 14%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/border.cpp.o
-[ 15%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/box_helper.cpp.o
-[ 16%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/canvas.cpp.o
-[ 17%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/clear_under.cpp.o
-[ 18%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/color.cpp.o
-[ 19%] Linking CXX static library ../../../lib/libgtest.a
-[ 20%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/composite_decorator.cpp.o
-[ 20%] Built target gtest
-[ 21%] Building CXX object pixelator/CMakeFiles/stb_image_data_view.dir/stb_image_data_view.cpp.o
-[ 22%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/dbox.cpp.o
-[ 23%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/dim.cpp.o
-[ 24%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/flex.cpp.o
-[ 25%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/flexbox.cpp.o
-[ 26%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/flexbox_config.cpp.o
-[ 27%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/flexbox_helper.cpp.o
-[ 28%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/focus.cpp.o
-[ 29%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/frame.cpp.o
-[ 30%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/gauge.cpp.o
-[ 31%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/graph.cpp.o
-[ 32%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/gridbox.cpp.o
-[ 33%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/hbox.cpp.o
-[ 34%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/inverted.cpp.o
-[ 35%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/linear_gradient.cpp.o
-[ 36%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/node.cpp.o
-[ 37%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/node_decorator.cpp.o
-[ 38%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/paragraph.cpp.o
-[ 39%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/reflect.cpp.o
-[ 40%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/scroll_indicator.cpp.o
-[ 41%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/separator.cpp.o
-[ 42%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/size.cpp.o
-[ 43%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/spinner.cpp.o
-[ 44%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/strikethrough.cpp.o
-[ 45%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/table.cpp.o
-[ 46%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/text.cpp.o
-[ 47%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/underlined.cpp.o
-[ 48%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/underlined_double.cpp.o
-[ 49%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/util.cpp.o
-[ 50%] Building CXX object external/ftxui/CMakeFiles/dom.dir/src/ftxui/dom/vbox.cpp.o
-[ 51%] Linking CXX static library libftxui-dom.a
-[ 51%] Built target dom
+Internal ctest changing into directory: /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/build
+Test project /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/build
+      Start 11: PixelateImage.test1
+      Start 10: StbImage_test.test4
+ 1/23 Test #10: StbImage_test.test4 ..............................................   Passed    0.00 sec
+      Start  4: Image_test.test4
+ 2/23 Test  #4: Image_test.test4 .................................................   Passed    0.00 sec
+      Start  2: Image_test.test2
+ 3/23 Test  #2: Image_test.test2 .................................................   Passed    0.00 sec
+      Start  8: StbImage_test.test2
+ 4/23 Test #11: PixelateImage.test1 ..............................................   Passed    0.01 sec
+      Start  5: Image_test.test5
+ 5/23 Test  #8: StbImage_test.test2 ..............................................   Passed    0.00 sec
+      Start  6: Image_test.test6
+ 6/23 Test  #5: Image_test.test5 .................................................   Passed    0.00 sec
+      Start  7: StbImage_test.test1
+ 7/23 Test  #6: Image_test.test6 .................................................   Passed    0.00 sec
+      Start  9: StbImage_test.test3
+ 8/23 Test  #7: StbImage_test.test1 ..............................................   Passed    0.00 sec
+      Start 12: Drawer_Test.test1
+ 9/23 Test  #9: StbImage_test.test3 ..............................................   Passed    0.00 sec
+      Start  3: Image_test.test3
+10/23 Test #12: Drawer_Test.test1 ................................................   Passed    0.00 sec
+      Start  1: Image_test.test1
+11/23 Test  #3: Image_test.test3 .................................................   Passed    0.00 sec
+      Start 13: DrawerValidationTest.InitializeWithFixedSize
+12/23 Test  #1: Image_test.test1 .................................................   Passed    0.00 sec
+      Start 14: DrawerValidationTest.SetFromImage
+13/23 Test #13: DrawerValidationTest.InitializeWithFixedSize .....................   Passed    0.00 sec
+      Start 15: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage
+14/23 Test #14: DrawerValidationTest.SetFromImage ................................   Passed    0.00 sec
+      Start 16: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize
+15/23 Test #15: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage ........   Passed    0.00 sec
+      Start 17: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
+16/23 Test #16: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize ...........   Passed    0.00 sec
+      Start 18: ImageTest.AtMethodSetsAndReturnsCorrectColor
+17/23 Test #17: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor ...   Passed    0.00 sec
+      Start 19: ImageTest.CanBeConstructedByCopyingAnExistingImage
+18/23 Test #18: ImageTest.AtMethodSetsAndReturnsCorrectColor .....................   Passed    0.00 sec
+      Start 20: ImageTest.CanBeConstructedByMovingAnExistingImage
+19/23 Test #19: ImageTest.CanBeConstructedByCopyingAnExistingImage ...............   Passed    0.00 sec
+      Start 21: StbImageDataViewValidationTest.Initialization
+20/23 Test #20: ImageTest.CanBeConstructedByMovingAnExistingImage ................   Passed    0.00 sec
+      Start 22: StbImageDataViewValidationTest.MoveConstructor
+21/23 Test #21: StbImageDataViewValidationTest.Initialization ....................   Passed    0.00 sec
+      Start 23: StbImageDataViewValidationTest.MoveAssignmentOperator
+22/23 Test #22: StbImageDataViewValidationTest.MoveConstructor ...................***Failed    0.00 sec
+Running main() from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/external/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = StbImageDataViewValidationTest.MoveConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StbImageDataViewValidationTest
+[ RUN      ] StbImageDataViewValidationTest.MoveConstructor
+/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/stb_image_data_view_test.cpp:36: Failure
+Value of: image.empty()
+  Actual: false
+Expected: true
+
+[  FAILED  ] StbImageDataViewValidationTest.MoveConstructor (0 ms)
+[----------] 1 test from StbImageDataViewValidationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] StbImageDataViewValidationTest.MoveConstructor
+
+ 1 FAILED TEST
+
+23/23 Test #23: StbImageDataViewValidationTest.MoveAssignmentOperator ............***Failed    0.00 sec
+Running main() from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/external/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = StbImageDataViewValidationTest.MoveAssignmentOperator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StbImageDataViewValidationTest
+[ RUN      ] StbImageDataViewValidationTest.MoveAssignmentOperator
+/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/stb_image_data_view_test.cpp:65: Failure
+Expected equality of these values:
+  image_to_move_to.at(3, 0)
+    Which is: 4-byte object <01-00 00-00>
+  kWhite
+    Which is: 4-byte object <01-0F FF-FF>
+
+[  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator (0 ms)
+[----------] 1 test from StbImageDataViewValidationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator
+
+ 1 FAILED TEST
+
+
+91% tests passed, 2 tests failed out of 23
+
+Total Test time (real) =   0.03 sec
+
+The following tests FAILED:
+	 22 - StbImageDataViewValidationTest.MoveConstructor (Failed)
+	 23 - StbImageDataViewValidationTest.MoveAssignmentOperator (Failed)
 
 ```
 
