@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: Homework_5_update
-Commit: 8abd0d19d90bd8451a2a2145868ea20517705593
+Commit: fb6ec0868d6a9714f554d8ede9793e79cafac951
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -51,22 +51,22 @@ Test project /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/bu
       Start 11: PixelateImage.test1
       Start  2: Image_test.test2
  1/23 Test  #2: Image_test.test2 .................................................   Passed    0.00 sec
-      Start 10: StbImage_test.test4
- 2/23 Test #10: StbImage_test.test4 ..............................................   Passed    0.00 sec
       Start  4: Image_test.test4
- 3/23 Test  #4: Image_test.test4 .................................................   Passed    0.00 sec
+ 2/23 Test  #4: Image_test.test4 .................................................   Passed    0.00 sec
       Start  8: StbImage_test.test2
- 4/23 Test #11: PixelateImage.test1 ..............................................   Passed    0.01 sec
-      Start  6: Image_test.test6
- 5/23 Test  #8: StbImage_test.test2 ..............................................   Passed    0.00 sec
-      Start  9: StbImage_test.test3
- 6/23 Test  #6: Image_test.test6 .................................................   Passed    0.00 sec
-      Start  7: StbImage_test.test1
- 7/23 Test  #9: StbImage_test.test3 ..............................................   Passed    0.00 sec
+ 3/23 Test  #8: StbImage_test.test2 ..............................................   Passed    0.00 sec
       Start  5: Image_test.test5
- 8/23 Test  #7: StbImage_test.test1 ..............................................   Passed    0.00 sec
+ 4/23 Test #11: PixelateImage.test1 ..............................................   Passed    0.01 sec
+      Start 10: StbImage_test.test4
+ 5/23 Test  #5: Image_test.test5 .................................................   Passed    0.00 sec
+      Start  6: Image_test.test6
+ 6/23 Test #10: StbImage_test.test4 ..............................................   Passed    0.00 sec
+      Start  9: StbImage_test.test3
+ 7/23 Test  #6: Image_test.test6 .................................................   Passed    0.00 sec
+      Start  7: StbImage_test.test1
+ 8/23 Test  #9: StbImage_test.test3 ..............................................   Passed    0.00 sec
       Start 12: Drawer_Test.test1
- 9/23 Test  #5: Image_test.test5 .................................................   Passed    0.00 sec
+ 9/23 Test  #7: StbImage_test.test1 ..............................................   Passed    0.00 sec
       Start  1: Image_test.test1
 10/23 Test #12: Drawer_Test.test1 ................................................   Passed    0.00 sec
       Start  3: Image_test.test3
