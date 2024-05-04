@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: Homework_5_update
-Commit: 6c3e94973c7829c2106a887682d1869e776adce5
+Commit: 6f77d9b181dc981b2366f9a32f21c8657f2a4b28
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -76,6 +76,10 @@ In file included from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80f
 /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:24:1: warning:   when initialized here [-Wreorder]
    24 | pixelator::StbImageDataView::StbImageDataView(StbImageDataView&& other_image)
       | ^~~~~~~~~
+/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp: In member function ‘pixelator::StbImageDataView& pixelator::StbImageDataView::operator=(pixelator::StbImageDataView&&)’:
+/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.cpp:38:31: error: ‘other_image’ was not declared in this scope
+   38 |   if (image_) stbi_image_free(other_image);
+      |                               ^~~~~~~~~~~
 gmake[2]: *** [pixelator/CMakeFiles/stb_image_data_view.dir/build.make:76: pixelator/CMakeFiles/stb_image_data_view.dir/stb_image_data_view.cpp.o] Error 1
 gmake[1]: *** [CMakeFiles/Makefile2:1196: pixelator/CMakeFiles/stb_image_data_view.dir/all] Error 2
 gmake[1]: *** Waiting for unfinished jobs....
@@ -85,8 +89,8 @@ gmake: *** [Makefile:166: all] Error 2
 
 **`stdout`**
 ```
-[  1%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
-[  2%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/box.cpp.o
+[  1%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/box.cpp.o
+[  2%] Building CXX object external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
 [  3%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/color.cpp.o
 [  4%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/color_info.cpp.o
 [  5%] Building CXX object external/ftxui/CMakeFiles/screen.dir/src/ftxui/screen/image.cpp.o
