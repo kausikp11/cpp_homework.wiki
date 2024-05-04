@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: Homework_5_update
-Commit: f09d234e1be3c2507fb556dfa64d716f0be5fc7c
+Commit: de209488b0899cd18a7dc52863e385714be72e85
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -48,7 +48,7 @@ In file included from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80f
    10 | class Image {
       |       ^~~~~
 /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/image.hpp:18:3: note: constructor is not user-provided because it is explicitly defaulted in the class body
-   18 |   Image() = default;
+   18 |   Image(/* args */) = default;
       |   ^~~~~
 In file included from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/image.hpp:5,
                  from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/image_test.cpp:1:
