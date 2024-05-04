@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: Homework_5_update
-Commit: 88e91bd51ecc20a0cbe0332f4afd53ef637d9eee
+Commit: c510ba781ca78ccaa12b2349bdc425a3e50899a4
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -51,26 +51,26 @@ Test project /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/bu
       Start 11: PixelateImage.test1
       Start  2: Image_test.test2
  1/23 Test  #2: Image_test.test2 .................................................   Passed    0.00 sec
-      Start  1: Image_test.test1
- 2/23 Test  #1: Image_test.test1 .................................................   Passed    0.00 sec
-      Start  4: Image_test.test4
- 3/23 Test  #4: Image_test.test4 .................................................   Passed    0.00 sec
-      Start  8: StbImage_test.test2
- 4/23 Test #11: PixelateImage.test1 ..............................................   Passed    0.01 sec
-      Start  5: Image_test.test5
- 5/23 Test  #8: StbImage_test.test2 ..............................................   Passed    0.00 sec
-      Start 10: StbImage_test.test4
- 6/23 Test  #5: Image_test.test5 .................................................   Passed    0.00 sec
-      Start  6: Image_test.test6
- 7/23 Test #10: StbImage_test.test4 ..............................................   Passed    0.00 sec
       Start  7: StbImage_test.test1
- 8/23 Test  #6: Image_test.test6 .................................................   Passed    0.00 sec
-      Start  9: StbImage_test.test3
- 9/23 Test  #7: StbImage_test.test1 ..............................................   Passed    0.00 sec
+ 2/23 Test  #7: StbImage_test.test1 ..............................................   Passed    0.00 sec
+      Start  8: StbImage_test.test2
+ 3/23 Test  #8: StbImage_test.test2 ..............................................   Passed    0.00 sec
+      Start  4: Image_test.test4
+ 4/23 Test #11: PixelateImage.test1 ..............................................   Passed    0.01 sec
+      Start  1: Image_test.test1
+ 5/23 Test  #4: Image_test.test4 .................................................   Passed    0.00 sec
+      Start  5: Image_test.test5
+ 6/23 Test  #1: Image_test.test1 .................................................   Passed    0.00 sec
+      Start 10: StbImage_test.test4
+ 7/23 Test  #5: Image_test.test5 .................................................   Passed    0.00 sec
+      Start  6: Image_test.test6
+ 8/23 Test #10: StbImage_test.test4 ..............................................   Passed    0.00 sec
       Start 12: Drawer_Test.test1
-10/23 Test  #9: StbImage_test.test3 ..............................................   Passed    0.00 sec
+ 9/23 Test  #6: Image_test.test6 .................................................   Passed    0.00 sec
+      Start  9: StbImage_test.test3
+10/23 Test #12: Drawer_Test.test1 ................................................   Passed    0.00 sec
       Start  3: Image_test.test3
-11/23 Test #12: Drawer_Test.test1 ................................................   Passed    0.00 sec
+11/23 Test  #9: StbImage_test.test3 ..............................................   Passed    0.00 sec
       Start 13: DrawerValidationTest.InitializeWithFixedSize
 12/23 Test  #3: Image_test.test3 .................................................   Passed    0.00 sec
       Start 14: DrawerValidationTest.SetFromImage
