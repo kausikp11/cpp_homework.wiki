@@ -1,7 +1,7 @@
 ```
 Author: kausikp11
 Branch: Homework_5_update
-Commit: b80b6b3c65a5ebf83495ed7578806fef5ddf7bdb
+Commit: 88e91bd51ecc20a0cbe0332f4afd53ef637d9eee
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -28,75 +28,126 @@ Commit: b80b6b3c65a5ebf83495ed7578806fef5ddf7bdb
 | Homework 5 | Pixelator build | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Run your tests | ✅ |
-|  |  | Inject and build validation tests | ❌ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 5 | Pixelator build | Inject and build validation tests</b></summary>
+<details><summary><b>Homework 5 | Pixelator build | Run your and validation tests</b></summary>
 
 
-**`Status code`** 2
+**`Status code`** 8
 
 **`stderr`**
 ```css
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/image_test.cpp: In member function ‘virtual void ImageValidationTest_DefaultConstructorCreatesAnEmptyImage_Test::TestBody()’:
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/image_test.cpp:12:15: error: uninitialized ‘const image’ [-fpermissive]
-   12 |   const Image image;
-      |               ^~~~~
-In file included from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/image_test.cpp:1:
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/image.hpp:10:7: note: ‘const class pixelator::Image’ has no user-provided default constructor
-   10 | class Image {
-      |       ^~~~~
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/image.hpp:18:3: note: constructor is not user-provided because it is explicitly defaulted in the class body
-   18 |   Image(/* args */) = default;
-      |   ^~~~~
-In file included from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/image.hpp:5,
-                 from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/image_test.cpp:1:
-/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/pixelator/stb_image_data_view.hpp:11:7: note: and the implicitly-defined constructor does not initialize ‘int pixelator::Size::rows’
-   11 |   int rows;
-      |       ^~~~
-gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:90: validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o] Error 1
-gmake[2]: *** Waiting for unfinished jobs....
-gmake[1]: *** [CMakeFiles/Makefile2:1482: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
-gmake: *** [Makefile:166: all] Error 2
+Errors while running CTest
 
 ```
 
 **`stdout`**
 ```
--- CMAKE_BUILD_TYPE: Release
--- ┌─ FTXUI options ─────────────────────
--- │ FTXUI_ENABLE_INSTALL     : ON
--- │ FTXUI_BUILD_EXAMPLES     : OFF
--- │ FTXUI_QUIET              : OFF
--- │ FTXUI_BUILD_DOCS         : OFF
--- │ FTXUI_BUILD_TESTS        : OFF
--- │ FTXUI_BUILD_TESTS_FUZZER : OFF
--- │ FTXUI_ENABLE_COVERAGE    : OFF
--- │ FTXUI_DEV_WARNINGS       : OFF
--- │ FTXUI_CLANG_TIDY         : OFF
--- └─────────────────────────────────────
--- Configuring done (0.0s)
--- Generating done (0.0s)
--- Build files have been written to: /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/build
-[  2%] Built target gtest
-[ 10%] Built target screen
-[ 12%] Built target gmock
-[ 14%] Built target gtest_main
-[ 16%] Built target stb_image_data_view
-[ 18%] Built target gmock_main
-[ 20%] Built target image
-[ 22%] Built target stb_image_data_view_test
-[ 61%] Built target dom
-[ 63%] Built target pixelate_image
-[ 65%] Built target image_test
-[ 67%] Built target drawer
-[ 69%] Built target pixelate_image_test
-[ 93%] Built target component
-[ 94%] Built target drawer_test
-[ 96%] Built target pixelate
-[ 97%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
-[ 98%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o
+Internal ctest changing into directory: /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/build
+Test project /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/build
+      Start 11: PixelateImage.test1
+      Start  2: Image_test.test2
+ 1/23 Test  #2: Image_test.test2 .................................................   Passed    0.00 sec
+      Start  1: Image_test.test1
+ 2/23 Test  #1: Image_test.test1 .................................................   Passed    0.00 sec
+      Start  4: Image_test.test4
+ 3/23 Test  #4: Image_test.test4 .................................................   Passed    0.00 sec
+      Start  8: StbImage_test.test2
+ 4/23 Test #11: PixelateImage.test1 ..............................................   Passed    0.01 sec
+      Start  5: Image_test.test5
+ 5/23 Test  #8: StbImage_test.test2 ..............................................   Passed    0.00 sec
+      Start 10: StbImage_test.test4
+ 6/23 Test  #5: Image_test.test5 .................................................   Passed    0.00 sec
+      Start  6: Image_test.test6
+ 7/23 Test #10: StbImage_test.test4 ..............................................   Passed    0.00 sec
+      Start  7: StbImage_test.test1
+ 8/23 Test  #6: Image_test.test6 .................................................   Passed    0.00 sec
+      Start  9: StbImage_test.test3
+ 9/23 Test  #7: StbImage_test.test1 ..............................................   Passed    0.00 sec
+      Start 12: Drawer_Test.test1
+10/23 Test  #9: StbImage_test.test3 ..............................................   Passed    0.00 sec
+      Start  3: Image_test.test3
+11/23 Test #12: Drawer_Test.test1 ................................................   Passed    0.00 sec
+      Start 13: DrawerValidationTest.InitializeWithFixedSize
+12/23 Test  #3: Image_test.test3 .................................................   Passed    0.00 sec
+      Start 14: DrawerValidationTest.SetFromImage
+13/23 Test #13: DrawerValidationTest.InitializeWithFixedSize .....................   Passed    0.00 sec
+      Start 15: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage
+14/23 Test #14: DrawerValidationTest.SetFromImage ................................   Passed    0.00 sec
+      Start 16: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize
+15/23 Test #15: ImageValidationTest.DefaultConstructorCreatesAnEmptyImage ........   Passed    0.00 sec
+      Start 17: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor
+16/23 Test #16: ImageValidationTest.ImageCreatedWithSizeHasCorrectSize ...........   Passed    0.00 sec
+      Start 18: ImageTest.AtMethodSetsAndReturnsCorrectColor
+17/23 Test #17: ImageValidationTest.ImageCreatedWithSizeHasCorrectDefaultColor ...   Passed    0.00 sec
+      Start 19: ImageTest.CanBeConstructedByCopyingAnExistingImage
+18/23 Test #18: ImageTest.AtMethodSetsAndReturnsCorrectColor .....................   Passed    0.00 sec
+      Start 20: ImageTest.CanBeConstructedByMovingAnExistingImage
+19/23 Test #19: ImageTest.CanBeConstructedByCopyingAnExistingImage ...............   Passed    0.00 sec
+      Start 21: StbImageDataViewValidationTest.Initialization
+20/23 Test #20: ImageTest.CanBeConstructedByMovingAnExistingImage ................   Passed    0.00 sec
+      Start 22: StbImageDataViewValidationTest.MoveConstructor
+21/23 Test #21: StbImageDataViewValidationTest.Initialization ....................   Passed    0.00 sec
+      Start 23: StbImageDataViewValidationTest.MoveAssignmentOperator
+22/23 Test #22: StbImageDataViewValidationTest.MoveConstructor ...................***Failed    0.00 sec
+Running main() from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/external/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = StbImageDataViewValidationTest.MoveConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StbImageDataViewValidationTest
+[ RUN      ] StbImageDataViewValidationTest.MoveConstructor
+/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/stb_image_data_view_test.cpp:36: Failure
+Value of: image.empty()
+  Actual: false
+Expected: true
+
+[  FAILED  ] StbImageDataViewValidationTest.MoveConstructor (0 ms)
+[----------] 1 test from StbImageDataViewValidationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] StbImageDataViewValidationTest.MoveConstructor
+
+ 1 FAILED TEST
+
+23/23 Test #23: StbImageDataViewValidationTest.MoveAssignmentOperator ............***Failed    0.00 sec
+Running main() from /tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/external/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = StbImageDataViewValidationTest.MoveAssignmentOperator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StbImageDataViewValidationTest
+[ RUN      ] StbImageDataViewValidationTest.MoveAssignmentOperator
+/tmp/homework_checker/pixelator_49f31b418e38cf02e8a85fd80ff03369/validation_tests/stb_image_data_view_test.cpp:65: Failure
+Expected equality of these values:
+  image_to_move_to.at(3, 0)
+    Which is: 4-byte object <01-00 00-00>
+  kWhite
+    Which is: 4-byte object <01-0F FF-FF>
+
+[  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator (0 ms)
+[----------] 1 test from StbImageDataViewValidationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] StbImageDataViewValidationTest.MoveAssignmentOperator
+
+ 1 FAILED TEST
+
+
+91% tests passed, 2 tests failed out of 23
+
+Total Test time (real) =   0.03 sec
+
+The following tests FAILED:
+	 22 - StbImageDataViewValidationTest.MoveConstructor (Failed)
+	 23 - StbImageDataViewValidationTest.MoveAssignmentOperator (Failed)
 
 ```
 
